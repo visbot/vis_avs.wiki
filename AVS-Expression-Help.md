@@ -151,7 +151,7 @@ returns the square root of `value`
 
 ### `invsqrt(value)`
 
-returns the reciprocal of the  square root of `value` (1/sqrt(value)) (uses a fast approximation, may not always = 1/sqrt(value) :)
+returns the reciprocal of the  square root of `value` (1/sqrt(value)) (uses a fast approximation, may not always = 1/sqrt(value) :smile:
 
 ### `pow(value,value2)`
 
@@ -219,7 +219,7 @@ new in AVS 2.8+: only one of valtrue/valfalse is evaluated, depending on conditi
 
 if `dest` is a variable, assigns the value of `source` to it. returns the value of `source`.
 
-a little trick: `assign(if(v,a,b),1.0);` is like if V is true, `a=1.0`, otherwise `b=1.0`. :)
+a little trick: `assign(if(v,a,b),1.0);` is like if V is true, `a=1.0`, otherwise `b=1.0`. :smile:
 
 ### `exec2(parm1, parm2)`
 
@@ -355,4 +355,66 @@ is the width of the screen, in pixels.
 
 is the height of the screen, in pixels.
 
-Anybody want to send me better text to put here? Please :)
+Anybody want to send me better text to put here? Please :smile:
+
+## Dynamic Distance Modifier
+
+The dynamic distance modifier allows you to dynamically (once per frame)
+change the source pixels for each ring of pixels out from the center.
+In the `pixel` code section, `d` represents the distance in pixels
+the current ring is from the center, and code can modify it to
+change the distance from the center where the source pixels for
+that ring would be read. This is a terrible explanation, and if
+you want to make a better one send it to me.
+
+**Examples:**
+
+Zoom in:
+
+    d=d*0.9
+
+Zoom out:
+
+    d=d*1.1
+
+Back and forth:
+
+    // Pixel
+    d=d*(1.0+0.1*cos(t));
+    
+    // Frame
+    t=t+0.1
+
+## Dynamic Movement
+
+*Dynamic movement help goes here (send me some :smile:)*
+
+## Dynamic Shift
+
+*Better Dynamic shift help goes here (send me some :smile:)*
+
+Variables:
+
+### `x`
+
+amount to shift horizontally (in pixels - set these)
+
+### `y`
+
+amount to shift vertically (in pixels - set these)
+
+### `w`
+
+width (in pixels)
+
+### `h`
+
+height (in pixels)
+
+### `b`
+
+Beat
+
+### `alpha`
+
+alpha value (0.0-1.0) for blend
