@@ -355,7 +355,7 @@ is the width of the screen, in pixels.
 
 is the height of the screen, in pixels.
 
-Anybody want to send me better text to put here? Please :smile:
+*Anybody want to send me better text to put here? Please :smile:*
 
 ## Dynamic Distance Modifier
 
