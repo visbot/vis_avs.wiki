@@ -109,7 +109,7 @@ converts two values to integer, returns bitwise AND of both values
 
 Functions available from code:
 
-#### `abs(value)`
+### `abs(value)`
 
 returns the absolute value of `value`
 
