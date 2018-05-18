@@ -291,7 +291,7 @@ the return value of `loop()` is undefined and should not be used.
 
 can be used in place of '3.14159'
 
-### `$E'`
+### `$E`
 
 can be used in place of '2.71828'
 
