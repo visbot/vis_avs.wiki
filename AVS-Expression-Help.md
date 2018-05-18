@@ -317,7 +317,11 @@ For the 'Per Point' expression (which happens 'n' times per frame), use:
 
 ### `x`
 
-and 'y' are the coordinates to draw to (-1..1)
+the horizontal coordinates to draw to (-1..1)
+
+### `y`
+
+the vertical coordinates to draw to (-1..1)
 
 ### `i`
 
